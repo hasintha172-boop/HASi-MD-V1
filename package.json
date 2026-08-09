@@ -1,0 +1,25 @@
+{
+  "name": "hasi-md-bot",
+  "version": "1.0.0",
+  "description": "HASi_MD - WhatsApp Multi-Device Bot by Baileys",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/hasi-md-bot.git"
+  },
+  "keywords": ["whatsapp", "bot", "md", "baileys", "hasi-md"],
+  "author": "HASi_MD",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.6.0",
+    "axios": "^1.6.0",
+    "chalk": "^4.1.2",
+    "fs-extra": "^11.1.1",
+    "moment-timezone": "^0.5.43",
+    "pino": "^8.16.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
